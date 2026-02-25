@@ -1,0 +1,8 @@
+pyspark==3.5.0
+delta-spark==3.2.0
+kafka-python==2.0.2
+boto3>=1.26.0
+pandas>=1.5.0
+matplotlib>=3.6.0
+# Note: s3fs removed — version resolution conflicts with boto3 pinning.
+# MinIO access is handled via hadoop-aws (JAR) inside the Spark submit command.

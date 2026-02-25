@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.venv311/
+.context/
+venv/
+ENV/
+
+# Spark / Hadoop
+.spark_checkpoints/
+.spark_temp/
+*.log
+spark-warehouse/
+metastore_db/
+derby.log
+event-logs/
+
+# Docker / Infrastructure
+implementation/minio-data/
+.dockerenv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
