@@ -1,5 +1,5 @@
 # FinGuard 360 — Platinum Edition 🛡️📈
-### *Real-Time Fraud Surveillance at Staff-Engineer Scale*
+### *Real-Time Fraud Surveillance at Production Scale*
 
 [![Spark](https://img.shields.io/badge/Apache_Spark-3.5.4-E25A1C?style=flat&logo=apachespark&logoColor=white)](https://spark.apache.org/)
 [![Delta Lake](https://img.shields.io/badge/Delta_Lake-3.2.0-00ADD8?style=flat&logo=delta-lake&logoColor=white)](https://delta.io/)
